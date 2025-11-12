@@ -1,0 +1,10 @@
+hero_component:
+  version: 1.x
+  js:
+    client/dist/hero_component.js: { minified: false, preprocess: false, attributes: { defer: true } }
+  css:
+    theme:
+      client/dist/main.css: {}
+  dependencies:
+    - core/drupal
+    - core/once

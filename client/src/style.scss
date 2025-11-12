@@ -1,0 +1,69 @@
+.react-hero-component {
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 600px;
+    width: 100%;
+    color: inherit;
+  }
+
+  .hero-content {
+    position: relative;
+    max-width: 400px;
+    padding: 2rem;
+  }
+
+  .hero-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+
+    @media (max-width: 768px) {
+      font-size: 2rem;
+    }
+  }
+
+  .hero-description {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    color: inherit;
+
+    @media (max-width: 768px) {
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+  }
+
+  .hero-cta-container {
+    display: flex;
+    gap: 12px;
+  }
+
+  .hero-cta {
+    display: inline-block;
+    padding: 6px 14px;
+    min-width: 80px;
+    background-color: #e31837;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: #c21530;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    &:active {
+      box-shadow: none;
+    }
+  }
+}

@@ -1,0 +1,57 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.react_hero_component.field_react_hero_cta_button
+    - field.field.paragraph.react_hero_component.field_react_hero_description
+    - field.field.paragraph.react_hero_component.field_react_hero_image
+    - field.field.paragraph.react_hero_component.field_react_hero_title
+    - paragraphs.paragraphs_type.react_hero_component
+  module:
+    - image
+    - link
+    - text
+id: paragraph.react_hero_component.default
+targetEntityType: paragraph
+bundle: react_hero_component
+mode: default
+content:
+  field_react_hero_cta_button:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_react_hero_description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_react_hero_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_react_hero_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

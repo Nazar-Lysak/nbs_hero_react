@@ -1,0 +1,17 @@
+<?php
+
+/**
+ * @file
+ * React Hero module.
+ */
+
+/**
+ * Implements hook_theme().
+ */
+function react_hero_theme($existing, $type, $theme, $path) {
+  return [
+    'paragraph__react_hero_component' => [
+      'base hook' => 'paragraph',
+    ],
+  ];
+}

@@ -1,0 +1,9 @@
+langcode: en
+status: true
+dependencies: {  }
+id: react_hero_component
+label: 'React Hero Component'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

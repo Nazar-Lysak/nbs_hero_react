@@ -1,0 +1,42 @@
+{{ attach_library('react_hero/hero_component') }}
+
+{%
+  set classes = [
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished',
+    'react-hero-component'
+  ]
+%}
+
+{# Build CTA buttons array #}
+{% set cta_buttons = [] %}
+{% for item in paragraph.field_react_hero_cta_button %}
+  {% set cta_buttons = cta_buttons|merge([{
+    url: item.uri,
+    title: item.title,
+    target: item.options.attributes.target|default('_self'),
+  }]) %}
+{% endfor %}
+
+{# Prepare data for React #}
+{% set hero_data = {
+  id: paragraph.id(),
+  title: paragraph.field_react_hero_title.value,
+  description: paragraph.field_react_hero_description.value,
+  image: paragraph.field_react_hero_image.entity ? {
+    url: file_url(paragraph.field_react_hero_image.entity.uri.value)
+  } : null,
+  cta: cta_buttons,
+} %}
+
+{% block paragraph %}
+  <section
+    {{ attributes.addClass(classes) }}
+    data-react-hero="{{ hero_data|json_encode|e('html_attr') }}"
+    data-paragraph-id="{{ paragraph.id() }}"
+  >
+  
+  </section>
+{% endblock paragraph %}

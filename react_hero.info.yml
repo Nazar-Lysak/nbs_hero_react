@@ -1,0 +1,9 @@
+name: 'React Hero'
+description: 'Hero component built with React for Drupal'
+type: module
+core_version_requirement: ^9 || ^10 || ^11
+package: React Components
+dependencies:
+  - drupal:field
+  - drupal:text
+  - paragraphs:paragraphs

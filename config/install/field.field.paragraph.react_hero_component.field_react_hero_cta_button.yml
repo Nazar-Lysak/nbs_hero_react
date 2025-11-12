@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_react_hero_cta_button
+    - paragraphs.paragraphs_type.react_hero_component
+  module:
+    - link
+id: paragraph.react_hero_component.field_react_hero_cta_button
+field_name: field_react_hero_cta_button
+entity_type: paragraph
+bundle: react_hero_component
+label: 'CTA Button'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link
